@@ -17,12 +17,16 @@ QA Engineer with ~5 years of experience combining test automation and hands-on m
 - ISTQB® Certified Tester Foundation Level (2025)
 - Speaker at ŁuczniczQA 2026: "Automation is a team sport"
 
-## Portfolio (work in progress)
+## Portfolio
 
-- [Playwright + TypeScript BDD framework](https://github.com/AppelAgata/playwright-bdd-framework): UI and API tests for the Practice Software Testing "Toolshop" demo app
-- AI agent evaluation
-- Appium mobile tests
-- Manual QA samples
+Both projects test the same app, the Practice Software Testing "Toolshop" online shop, from two sides:
+
+| Project | What it shows |
+|---|---|
+| [**playwright-bdd-framework**](https://github.com/AppelAgata/playwright-bdd-framework) | Playwright + TypeScript framework with BDD (Gherkin) and Page Objects: UI and API tests, multi-session tests (customer and admin at the same time), permission checks, network mocking, accessibility (axe-core), visual regression, cross-browser and mobile viewport. CI on GitHub Actions runs against its own copy of the shop, with a [published test report](https://appelagata.github.io/playwright-bdd-framework/). 5 real bugs found and [documented](https://github.com/AppelAgata/playwright-bdd-framework/blob/main/docs/known-bugs.md). |
+| [**manual-qa-samples**](https://github.com/AppelAgata/manual-qa-samples) | One test round from risk analysis to release decision: test strategy and plan, 41 test cases linked to the automated tests, exploratory session notes, 18 bug reports with screenshots (EN/PL), WCAG 2.1 AA checklist and audit, test summary report. |
+
+Coming next: AI agent evaluation, Appium mobile tests.
 
 ## Contact
 
