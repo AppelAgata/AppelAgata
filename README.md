@@ -1,6 +1,6 @@
 # Hi, I'm Agata Appel
 
-**QA Automation Engineer | Mobile & Web | AI Agent Evaluation**
+**QA Automation Engineer | Mobile & Web | AI Agent Evaluation**<br>
 Bydgoszcz / Toruń, Poland
 
 QA Engineer with ~5 years of experience combining test automation and hands-on manual testing: native mobile (Appium, Python, iOS/Android), web (Playwright, TypeScript) and exploratory testing. Experienced in AI agent evaluation (test sets, prompt/model comparison, guardrails). IoT/embedded background (MQTT).
