@@ -19,14 +19,13 @@ QA Engineer with ~5 years of experience combining test automation and hands-on m
 
 ## Portfolio
 
-Both projects test the same app, the Practice Software Testing "Toolshop" online shop, from two sides:
-
 | Project | What it shows |
 |---|---|
-| [**playwright-bdd-framework**](https://github.com/AppelAgata/playwright-bdd-framework) | Playwright + TypeScript framework with BDD (Gherkin) and Page Objects: UI and API tests, multi-session tests (customer and admin at the same time), permission checks, network mocking, accessibility (axe-core), visual regression, cross-browser and mobile viewport. CI on GitHub Actions runs against its own copy of the shop, with a [published test report](https://appelagata.github.io/playwright-bdd-framework/). 5 real bugs found and [documented](https://github.com/AppelAgata/playwright-bdd-framework/blob/main/docs/known-bugs.md). |
-| [**manual-qa-samples**](https://github.com/AppelAgata/manual-qa-samples) | One test round from risk analysis to release decision: test strategy and plan, 41 test cases linked to the automated tests, exploratory session notes, 18 bug reports with screenshots (EN/PL), WCAG 2.1 AA checklist and audit, test summary report. |
+| [**bugnest**](https://github.com/AppelAgata/bugnest) | My own app, built to be tested: a bug-tracking workspace where an AI assistant turns a rough description into a draft bug report and test cases. Roles and invites, expiring share links for guests, live updates across sessions (Server-Sent Events), REST API with OpenAPI. 210 automated tests (Playwright + Vitest): a permission matrix of 12 actions × 5 user types, two browsers editing at once, share link and session security, accessibility, and every AI failure mode (timeout, refusal, invalid answer). Built milestone by milestone through pull requests with green CI. |
+| [**playwright-bdd-framework**](https://github.com/AppelAgata/playwright-bdd-framework) | Tests the Practice Software Testing "Toolshop" online shop. Playwright + TypeScript framework with BDD (Gherkin) and Page Objects: UI and API tests, multi-session tests (customer and admin at the same time), permission checks, network mocking, accessibility (axe-core), visual regression, cross-browser and mobile viewport. CI on GitHub Actions runs against its own copy of the shop, with a [published test report](https://appelagata.github.io/playwright-bdd-framework/). 5 real bugs found and [documented](https://github.com/AppelAgata/playwright-bdd-framework/blob/main/docs/known-bugs.md). |
+| [**manual-qa-samples**](https://github.com/AppelAgata/manual-qa-samples) | Same Toolshop app as the framework above, tested by hand. One test round from risk analysis to release decision: test strategy and plan, 41 test cases linked to the automated tests, exploratory session notes, 18 bug reports with screenshots (EN/PL), WCAG 2.1 AA checklist and audit, test summary report. |
 
-Coming next: AI agent evaluation, Appium mobile tests.
+Coming next: evaluation of the bugnest AI assistant (test set, model comparison, prompt injection cases), Appium mobile tests.
 
 ## Contact
 
